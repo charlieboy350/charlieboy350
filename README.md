@@ -1,9 +1,9 @@
 <img src="banner.png" alt="Naeem Ur Rehman: Founder of GroupSkope, Lead Full-Stack Developer at Rollpay. You bring the problem, I deliver the solution." width="100%" />
 
 <p align="center">
-  <a href="https://www.naeemurrehman.com"><img src="https://img.shields.io/badge/Portfolio-naeemurrehman.com-34e0a1?style=for-the-badge&labelColor=04392b" alt="Portfolio" /></a>
-  <a href="https://groupskope.com"><img src="https://img.shields.io/badge/Founder-GroupSkope-34e0a1?style=for-the-badge&labelColor=04392b" alt="GroupSkope" /></a>
-  <a href="https://www.linkedin.com/in/dev-naeem-rehman/"><img src="https://img.shields.io/badge/LinkedIn-Connect-34e0a1?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=04392b" alt="LinkedIn" /></a>
+  <a href="https://www.naeemurrehman.com"><img src="https://img.shields.io/badge/Portfolio-04392b?style=for-the-badge&logo=googlechrome&logoColor=34e0a1" alt="Portfolio" /></a>
+  <a href="https://groupskope.com"><img src="https://img.shields.io/badge/GroupSkope-04392b?style=for-the-badge&logo=whatsapp&logoColor=34e0a1" alt="GroupSkope" /></a>
+  <a href="https://www.linkedin.com/in/dev-naeem-rehman/"><img src="https://img.shields.io/badge/LinkedIn-04392b?style=for-the-badge&logo=linkedin&logoColor=34e0a1" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
