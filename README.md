@@ -19,14 +19,14 @@ I turn business problems into software people use every day. For **13 years** I'
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>🏋️ <a href="https://rollpay.co">Rollpay</a></h3>
+      <sub><b>Lead Full-Stack Developer</b> · <a href="https://rollpay.co">rollpay.co</a></sub>
+      <p>A multi-tenant gym management SaaS used by <b>50+ businesses</b>, with recurring billing, real-time check-ins, custom domains and an AWS Bedrock AI assistant.</p>
+    </td>
+    <td width="50%" valign="top">
       <h3>💬 <a href="https://groupskope.com">GroupSkope</a></h3>
       <sub><b>Founder</b></sub>
       <p>A customer support tool for WhatsApp groups. Send one update to every customer group, answer from a shared inbox, and let <b>SkopeAI</b> turn issues into tickets for the right person.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏋️ <a href="https://www.rollpayments.com">Rollpay</a></h3>
-      <sub><b>Lead Full-Stack Developer</b></sub>
-      <p>A multi-tenant gym management SaaS used by <b>50+ businesses</b>, with recurring billing, real-time check-ins, custom domains and an AWS Bedrock AI assistant.</p>
     </td>
   </tr>
 </table>
