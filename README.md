@@ -14,6 +14,8 @@
 
 I turn business problems into software people use every day. For **13 years** I've built SaaS platforms, management systems, web and mobile apps and AI features for clients in the **UK, US, Spain and Pakistan**, and I own each project end to end: database, APIs, interface, hosting and support.
 
+🌐 **Full-stack web and app developer.** Portfolio, case studies and blog: **[naeemurrehman.com](https://www.naeemurrehman.com)**
+
 ## 🚀 What I'm building now
 
 <table>
